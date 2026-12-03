@@ -1,0 +1,14 @@
+{
+  "name": "Attendance Manager",
+  "url": "https://royalkingsj.github.io/mit-attendance-calculator/index.html",
+  "description": "Know where you stand before you skip. Calculate your attendance, plan your semester, and check how many bunks you have left.",
+  "category": "Planning",
+  "tags": ["Attendance", "Bunk calculator", "MIT Bengaluru"],
+  "icon": "calendar",
+  "color": "green",
+  "credit": "By Sanskar",
+  "action": "Plan my attendance",
+  "order": 2,
+  "featured": true,
+  "enabled": true
+}

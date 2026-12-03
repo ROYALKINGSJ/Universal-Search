@@ -1,0 +1,14 @@
+{
+  "name": "Previous Year Papers",
+  "url": "https://paper.shrit.in/",
+  "description": "The exam prep shortcut. Find previous year question papers and head into your next exam a little more prepared.",
+  "category": "Academics",
+  "tags": ["PYQs", "Exam prep", "Question papers"],
+  "icon": "papers",
+  "color": "orange",
+  "credit": "By Shrit",
+  "action": "Browse papers",
+  "order": 1,
+  "featured": true,
+  "enabled": true
+}

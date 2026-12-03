@@ -1,0 +1,14 @@
+{
+  "name": "My new resource",
+  "url": "https://example.com/",
+  "description": "A short explanation of what this resource helps students do.",
+  "category": "Academics",
+  "tags": ["Notes", "Study"],
+  "icon": "book",
+  "color": "blue",
+  "credit": "By your name",
+  "action": "Open resource",
+  "order": 10,
+  "featured": false,
+  "enabled": true
+}

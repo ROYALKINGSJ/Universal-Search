@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="A student-built starting point for MAHE Bengaluru. Find previous year papers, manage attendance, and keep useful campus links in one place.">
+  <title>Campus Desk — MAHE Bengaluru</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23eb623c'/%3E%3Cpath d='M18 44V22l14 9 14-9v22M18 22l14-8 14 8' fill='none' stroke='white' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <style>/*__STYLES__*/</style>
+</head>
+<body>
+  <a class="skip" href="#resources">Skip to resources</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#" aria-label="Campus Desk home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M7 24V10l9 6 9-6v14M7 10l9-5 9 5"/></svg></span><span>campus<span class="brand-light">desk</span><span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation"><a href="#resources" class="nav-current">Resources</a><button type="button" id="about-button">About the desk <span aria-hidden="true">↗</span></button></nav>
+    <div class="header-end"><span class="campus-label"><span></span> MAHE · BENGALURU</span><button type="button" class="icon-button theme-toggle" aria-label="Switch to dark theme" title="Switch theme"></button></div>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy"><div class="eyebrow"><span class="tiny-star">✳</span> LESS SEARCHING. MORE LIVING.</div>
+      <h1 id="hero-title">Campus life.<br>A little <span class="serif">simpler.</span><span class="title-dot">*</span></h1>
+      <p>Your papers, your attendance, your everyday essentials.<br class="desktop-break"> One little corner of the internet for MAHE Bengaluru.</p>
+      <a class="primary-button" href="#resources">Find what you need <span aria-hidden="true">↘</span></a>
+      <div class="hero-foot"><span class="mini-avatars" aria-hidden="true"><i>m</i><i>b</i><i>✳</i></span><span>Made by students. For the rest of us.</span></div>
+      </div>
+      <div class="desk-art" aria-hidden="true">
+        <div class="art-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-note"><span class="note-hole"></span><span class="note-hole"></span><span class="note-hole"></span><div class="note-top">THE SEMESTER SURVIVAL KIT <span>↗</span></div><div class="note-title">You've got<br>this.</div><div class="note-item"><span>✓</span> Find the right papers</div><div class="note-item"><span>✓</span> Keep attendance in check</div><div class="note-item"><span class="check-empty"></span> Make room for life</div><div class="note-bottom">a little less chaos, please.</div></div>
+        <div class="art-sticker"><svg viewBox="0 0 48 48"><path d="m5 18 19-10 19 10-19 10L5 18Zm8 6v10c7 6 15 6 22 0V24M43 18v16"/></svg><span>MAHE<br>BENGALURU</span></div>
+        <div class="art-tab"><span>✳</span> YOUR CAMPUS, CONNECTED.</div><span class="art-spark spark-one">✳</span><span class="art-spark spark-two">+</span>
+      </div>
+    </section>
+    <div class="ticker"><div class="wrap ticker-inner"><span>GOOD LINKS. ZERO TAB CHAOS.</span><span aria-hidden="true">✳</span><span>BUILT FOR CAMPUS DAYS</span><span aria-hidden="true">✳</span><span>BOOKMARK THIS LITTLE CORNER</span><span aria-hidden="true">✳</span></div></div>
+    <section class="resources wrap" id="resources" aria-labelledby="resource-heading">
+      <div class="section-top"><div><div class="eyebrow muted">THE USEFUL STUFF</div><h2 id="resource-heading">Your campus toolkit<span class="title-dot">.</span></h2><p>A few good resources. A lot of time saved.</p></div><span class="resource-total" id="resource-total"></span></div>
+      <div class="tool-bar"><div class="filters" id="filters" role="group" aria-label="Filter resources"></div><div class="search-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><label class="sr-only" for="search">Search resources</label><input id="search" type="search" placeholder="Find a resource…" autocomplete="off"><kbd aria-hidden="true">/</kbd></div></div>
+      <div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><span>SMALL COLLECTION. BIG HELP.</span></div>
+      <div id="resource-grid" class="resource-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><span aria-hidden="true">⌕</span><h3 id="empty-title">Nothing here just yet.</h3><p id="empty-description"></p><button class="secondary-button" id="reset-filters" type="button">Show all resources <span aria-hidden="true">↗</span></button></div>
+      <noscript><p>Enable JavaScript to search and save resources. You can still use these links:</p><ul><!--__NOSCRIPT__--></ul></noscript>
+      <aside class="desk-note"><div class="desk-note-icon" aria-hidden="true">✳</div><div><h3>A small desk. Room to grow.</h3><p>Useful student-made tools deserve a place here. This collection will grow with campus.</p></div><button id="how-button" type="button">How this works <span aria-hidden="true">↗</span></button></aside>
+    </section>
+  </main>
+  <footer class="wrap"><a class="footer-brand" href="#">campusdesk.</a><span>A student-built hub · Not affiliated with MAHE</span><span>Made for life between lectures <span class="title-dot">✳</span></span></footer>
+  <dialog id="about-dialog"><div class="dialog-top"><span class="eyebrow">A LITTLE ABOUT THE DESK</span><button type="button" class="icon-button" id="close-dialog" aria-label="Close about dialog">×</button></div><h2>One place to<br>start your day<span class="title-dot">.</span></h2><p>Campus Desk brings useful resources for MAHE Bengaluru students into one place, starting with previous year papers and attendance planning.</p><div class="about-line"><span>01</span><div><h3>Find your next shortcut</h3><p>Search by name, topic, or category. Each card takes you straight to the original tool in a new tab.</p></div></div><div class="about-line"><span>02</span><div><h3>Make it your desk</h3><p>Tap a bookmark to save a resource. Favourites stay in this browser on this device. No account needed.</p></div></div><div class="about-line"><span>03</span><div><h3>Built by the community</h3><p>Resources belong to their creators. This is an independent student directory; course coverage and availability depend on each tool.</p></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script id="resource-data" type="application/json">/*__DATA__*/</script>
+  <script>/*__APP__*/</script>
+</body>
+</html>
