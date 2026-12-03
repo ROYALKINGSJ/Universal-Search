@@ -9,3 +9,15 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 /* Long resource labels stay inside their cards; the decorative collage never widens the page. */
 .hero{overflow:hidden}.resource-card h3,.resource-description,.card-category,.tag,.card-credit{overflow-wrap:anywhere}.card-link{flex-shrink:0;max-width:65%;overflow-wrap:anywhere}.card-link>span{flex-shrink:0}.filters{min-width:0}.filter{overflow-wrap:anywhere;max-width:100%}
+.art-note {
+  height: auto;
+  min-height: 335px;
+}
+
+.desk-art {
+  height: 420px;
+}
+
+.art-tab {
+  bottom: 0;
+}
