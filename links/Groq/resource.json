@@ -1,0 +1,14 @@
+{
+  "name": "Groq AI",
+  "url": "https://console.groq.com/",
+  "description": "Build AI-powered projects with fast model APIs and a free tier to get started.",
+  "category": "Development",
+  "tags": ["AI", "API Keys", "Free Tier", "LLMs", "Developer Tools"],
+  "icon": "code",
+  "color": "purple",
+  "credit": "By Groq",
+  "action": "Plan my attendance",
+  "order": 3,
+  "featured": false,
+  "enabled": true
+}
