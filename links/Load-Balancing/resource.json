@@ -1,0 +1,14 @@
+{
+  "name": "Wi-Fi + USB Load Balancing",
+  "url": "https://github.com/royalkingsj/campus-load-balancing",
+  "description": "Use your laptop Wi-Fi and Android USB tethering together. Follow a simple setup guide for Windows, Mac and Linux, and learn which downloads can benefit.",
+  "category": "Development",
+  "tags": ["Wi-Fi","USB tethering","Windows","macOS","Linux"],
+  "icon": "code",
+  "color": "purple",
+  "credit": "By Sanskar(MAHE)",
+  "action": "Open setup guide",
+  "order": 5,
+  "featured": true,
+  "enabled": true
+}

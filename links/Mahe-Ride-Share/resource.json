@@ -9,6 +9,6 @@
   "credit": "By Kushal(MAHE)",
   "action": "Find a ride",
   "order": 4,
-  "featured": true,
+  "featured": false,
   "enabled": true
 }
