@@ -1,0 +1,14 @@
+{
+  "name": "MAHE Ride Share",
+  "url": "https://maherideshare.in",
+  "description": "MAHE RideShare connects MIT Bengaluru students to find fellow students travelling to the same destination, making everyday commutes easier, more convenient, and collaborative",
+  "category": "Planning",
+  "tags": ["Ridesharing", "Carpooling", "Commute", "Travel"],
+  "icon": "globe",
+  "color": "blue",
+  "credit": "By Kushal(MAHE)",
+  "action": "Find a ride",
+  "order": 4,
+  "featured": true,
+  "enabled": true
+}
