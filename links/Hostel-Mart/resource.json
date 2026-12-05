@@ -3,7 +3,7 @@
   "url": "https://hostelmart-blr.vercel.app",
   "description": "A peer-to-peer campus marketplace for MIT Bengaluru students to buy and sell items within their own hostel and across all hostel blocks",
   "category": "Marketplace",
-  "tags": ["Marketplace", "Buy & Sell",],
+  "tags": ["Marketplace", "Buy & Sell"],
   "icon": "link",
   "color": "blue",
   "credit": "By Sarthak(MAHE)",
